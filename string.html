@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <p>String Operation </p>
+    </div>
+<script>
+    
+    let name="John Doe"
+    let first_name="John"
+    let last_name="Doe"
+
+    console.log(name.length)
+    console.log(name.charAt(0))
+    let sliced_name=name.slice(0,4)
+    console.log(sliced_name)
+    let age=23
+    console.log(`Jane is ${age} years old`)//template literals
+    console.log(name.toUpperCase())//toUpperCase() method converts the string to uppercase letters
+    console.log(name.toLowerCase())//toLowerCase() method converts the string to lowercase letters
+    console.log(name[3])
+    console.log(name[5])//indexing starts from 0
+    let sentence=" This is a sentence with extra spaces "//trimming the spaces
+    console.log(sentence.trim())//removes whitespace from both ends of a string
+    console.log(name.indexOf("D"))//returns the index of the first occurrence of a specified value in a string
+    console.log(name.lastIndexOf("o"))
+    console.log(first_name.concat(" ",last_name))//join to or multiple strings together
+    console.log(name.replace("John","Jane"))//replaces a specified value with another value in a string
+    console.log(name.includes("Doe"))//returns true if the string contains the specified value, otherwise false
+    let value="JAvaScript-is a programming-language"
+    console.log(value.split("-"))//splits a string into an array of substrings
+    console.log(value.split(""))//splits a string into an array of substrings
+
+    //(**) power by string methods
+
+</script>
+</body>
+</html>
