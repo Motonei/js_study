@@ -32,3 +32,14 @@ console.log(arr)//[true, 'hello', 90, 'yellow', 'blue', 'green', 45, 12]
 
 let new_array=[1,100,3,20,123]
 console.log(new_array.sort())//sorts the array in ascending order  [1, 3, 20, 100, 123]
+
+let new_array1=[1,100,3,20,123]
+console.log(new_array1.sort((a,b)=>b-a))//sorts the array in descending order  [123, 100, 20, 3, 1]     
+
+let my_arr = [23, 'Jane', 560, ['Lesson', 'Maths', {'currency' : 'KES'}], 987, 76, 'John']
+
+my_arr[4] = Number(String(my_arr[4]).split('').reverse().join(''))
+
+console.log(my_arr[4]) // 789
+
+console.log(my_arr) // [23, 'Jane', 560, Array(3), 789, 76, 'John']
